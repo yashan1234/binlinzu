@@ -1,0 +1,45 @@
+<view class="hero">滨邻租</view>
+<view class="slogan">滨江租房信息展示与查询工具</view>
+
+<view class="panel">
+  <view class="sec-title">平台说明</view>
+  <view class="text">滨邻租整理并展示杭州市滨江区各小区的租房信息，帮助租客按地铁站、预算、整租合租快速查找，并提供房东联系电话与微信供线下联系。平台仅提供信息展示与查询服务，不参与租赁交易，不收取任何费用。</view>
+</view>
+
+<view class="panel">
+  <view class="sec-title">信息来源与授权</view>
+  <view class="text">房源信息、图片与联系方式由平台人工采集整理，展示前已取得房东同意。信息如有变更或下架需求，房东可联系平台处理。</view>
+</view>
+
+<view class="panel">
+  <view class="sec-title">免责声明</view>
+  <view class="text">平台展示信息仅供参考，不构成任何租赁要约或担保。租金、押付、租期等以双方实地核验与书面约定为准。因线下交易产生的纠纷，平台不承担责任。</view>
+</view>
+
+<view class="panel warn">
+  <view class="sec-title">防诈骗提示</view>
+  <view class="text">看房前请核验房东身份与房产或安置证明；未实地看房前勿支付定金、押金；警惕明显低于市场价的房源与催促转账的话术。</view>
+</view>
+
+<view class="panel">
+  <view class="sec-title">信息纠错与投诉</view>
+  <view class="text">如发现房源信息不实、已过期或涉及侵权，请联系平台微信 Bin-Lin-zu，我们将在核实后 48 小时内处理或下架。</view>
+</view>
+
+<view class="panel">
+  <view class="sec-title">隐私保护指引</view>
+  <view class="sub">我们收集的信息</view>
+  <view class="text">房东信息（经授权）：姓氏、手机号（选填）、微信号、房产照片、身份证号（仅用于授权核实，不公开展示）。租客信息：微信 openid（微信 SDK 自动获取）、小程序访问日志（接口调用记录）。租客无需登录、注册或填写任何表单；本地收藏仅存储在您的设备上，不会上传。</view>
+  <view class="sub">我们如何使用信息</view>
+  <view class="text">房东信息用于在小程序内展示房源；openid 与访问日志仅用于安全风控（防爬虫、异常访问检测与处置），不用于其他目的。</view>
+  <view class="sub">信息保存</view>
+  <view class="text">房东信息在房源展示期间保存，房源下架后删除或匿名化处理；访问日志保存不超过 180 天。</view>
+  <view class="sub">信息共享与公开</view>
+  <view class="text">房东姓氏、微信、电话（如提供）、房产照片将在小程序内公开展示；除上述公开展示外，不会将您的信息提供给任何第三方。</view>
+  <view class="sub">您的权利</view>
+  <view class="text">房东可随时联系平台撤回授权，我们将立即下架对应房源并删除相关信息；租客可联系平台要求删除访问日志记录。联系方式：平台微信 Bin-Lin-zu。</view>
+</view>
+
+<view class="version">版本 0.5.0 · 产品文档 v2.3（法务修订）</view>
+
+<button class="switch-role" bindtap="switchRole">切换角色</button>

@@ -1,0 +1,30 @@
+<view class="rhero">
+  <image class="rlogo" src="/assets/logo.png" mode="aspectFill" />
+  <view class="rbrand">滨邻租</view>
+  <view class="rslogan">滨江租房信息展示与查询工具</view>
+</view>
+
+<view class="rask">请选择你的角色</view>
+
+<view class="rcard rent" bindtap="chooseRenter">
+  <view class="ric rent">租</view>
+  <view class="rtx">
+    <view class="rt">我是租客</view>
+    <view class="rd">筛选找房，一键联系房东</view>
+  </view>
+  <view class="rarr">›</view>
+</view>
+
+<view class="rcard land" bindtap="chooseLandlord">
+  <view class="ric land">房</view>
+  <view class="rtx">
+    <view class="rt">我是房东</view>
+    <view class="rd">联系平台登记房源，审核后展示</view>
+  </view>
+  <view class="rarr">›</view>
+</view>
+
+<view class="rfoot">
+  <view>角色仅用于导航 · 无需登录注册 · 不填写表单</view>
+  <view>可在「关于」页切换角色</view>
+</view>

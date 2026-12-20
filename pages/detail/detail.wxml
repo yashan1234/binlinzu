@@ -1,0 +1,69 @@
+<block wx:if="{{item}}">
+  <swiper wx:if="{{item.images && item.images.length}}" class="gallery" indicator-dots circular>
+    <swiper-item wx:for="{{item.images}}" wx:key="*this">
+      <image src="{{item}}" mode="aspectFill" data-src="{{item}}" bindtap="onPreview" />
+    </swiper-item>
+  </swiper>
+  <view wx:else class="hero">{{item.community}}</view>
+
+  <view class="panel">
+    <view class="title">{{item.title}}</view>
+    <view class="rent-row">
+      <text class="rent">{{item.rent}}</text>
+      <text class="unit">元/月 · {{item.payType}}</text>
+    </view>
+    <view class="grid">
+      <view class="cell"><text class="k">类型</text><text class="v">{{item.type}}</text></view>
+      <view class="cell"><text class="k">户型</text><text class="v">{{item.layout}}</text></view>
+      <view class="cell"><text class="k">面积</text><text class="v">{{item.area}}㎡</text></view>
+      <view class="cell"><text class="k">楼层</text><text class="v">{{item.floor}}</text></view>
+      <view class="cell"><text class="k">朝向</text><text class="v">{{item.orientation}}</text></view>
+      <view class="cell"><text class="k">地铁</text><text class="v">{{item.metro.station}}{{item.metro.distance}}m</text></view>
+    </view>
+    <view class="tag-row">
+      <text class="tag trust" wx:if="{{item.verified}}">已核验</text>
+      <text class="tag trust" wx:if="{{item.authorized}}">房东已授权</text>
+      <text class="tag" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="sec-title">房源描述</view>
+    <view class="desc">{{item.desc}}</view>
+  </view>
+
+  <view class="panel">
+    <view class="lord-h">
+      <text>房东 · {{item.landlordName}}</text>
+      <text class="tag trust" wx:if="{{item.authorized}}">房东已授权</text>
+    </view>
+
+    <view class="contact-row">
+      <view class="contact-info">
+        <text class="contact-label">房东微信</text>
+        <text class="contact-value">{{item.wechat}}</text>
+      </view>
+      <button class="copy-btn" bindtap="onCopyWechat">复制微信号</button>
+    </view>
+    <view class="hint">添加房东微信请备注租房</view>
+
+    <view class="contact-row">
+      <view class="contact-info">
+        <text class="contact-label">房东电话</text>
+        <text class="contact-value" wx:if="{{item.phone}}">{{maskedPhone}}</text>
+        <text class="contact-value phone-empty" wx:else>未提供电话</text>
+      </view>
+      <button class="call-btn" wx:if="{{item.phone}}" bindtap="onCall">拨打房东电话</button>
+      <button class="call-btn disabled" wx:else disabled>拨打房东电话</button>
+    </view>
+
+    <button class="fav-btn {{isFav ? 'on' : ''}}" bindtap="onFav">{{isFav ? '已收藏 · 点击取消' : '收藏该房源'}}</button>
+  </view>
+
+  <view class="notice">平台仅提供信息展示，不参与租赁交易；勿提前转账定金，实地核验后再签约。看房前请核验房东身份与房产或安置证明。</view>
+</block>
+
+<view wx:else class="empty">
+  <view>房源不存在或已下架</view>
+  <button class="go-btn" bindtap="goIndex">回首页找房</button>
+</view>

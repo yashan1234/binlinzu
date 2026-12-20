@@ -1,0 +1,26 @@
+<view class="lbody">
+  <view class="lt">登记房源</view>
+  <view class="ld">登记新房源请联系平台，由平台人工整理并审核后展示。</view>
+
+  <view class="lrow">
+    <view class="lri">
+      <view class="lrk">平台微信</view>
+      <view class="lrv">{{platform.wechat}}</view>
+    </view>
+    <button class="copy" bindtap="copyPlatform">复制</button>
+  </view>
+
+  <view class="lrow">
+    <view class="lri">
+      <view class="lrk">平台电话</view>
+      <view class="lrv" wx:if="{{platform.phone}}">{{phoneMasked}}</view>
+      <view class="lrv phone-empty" wx:else>未提供电话</view>
+    </view>
+    <button class="call" wx:if="{{platform.phone}}" bindtap="callPlatform">拨打</button>
+    <button class="call disabled" wx:else disabled>拨打</button>
+  </view>
+
+  <button class="lback" bindtap="backToRole">返回选择角色</button>
+
+  <view class="lnote">当前阶段房东无需注册账号；房源的登记、更新与下架由平台人工处理。</view>
+</view>

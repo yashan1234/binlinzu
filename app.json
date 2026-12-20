@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/role/role",
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/favorites/favorites",
+    "pages/about/about",
+    "pages/landlord/landlord",
+    "pages/privacy/privacy"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#0E8C86",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "滨邻租",
+    "backgroundColor": "#F5F7F7",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#7A8A8A",
+    "selectedColor": "#0E8C86",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "找房" },
+      { "pagePath": "pages/favorites/favorites", "text": "收藏" },
+      { "pagePath": "pages/about/about", "text": "关于" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

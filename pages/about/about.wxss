@@ -1,0 +1,71 @@
+.hero {
+  padding: 80rpx 0 16rpx;
+  text-align: center;
+  color: #0E8C86;
+  font-size: 64rpx;
+  font-weight: 800;
+}
+
+.slogan {
+  text-align: center;
+  color: #6B7C85;
+  font-size: 28rpx;
+  margin-bottom: 24rpx;
+}
+
+.panel {
+  margin: 24rpx;
+  padding: 32rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+}
+
+.panel.warn {
+  background: #FFF6E8;
+}
+
+.sec-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #17313B;
+  margin-bottom: 12rpx;
+}
+
+.panel.warn .sec-title {
+  color: #8A6116;
+}
+
+.text {
+  font-size: 28rpx;
+  color: #4A5B64;
+}
+
+.sub {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #17313B;
+  margin: 20rpx 0 6rpx;
+}
+
+.panel.warn .text {
+  color: #8A6116;
+}
+
+.version {
+  padding: 40rpx 0 24rpx;
+  text-align: center;
+  color: #98A6AD;
+  font-size: 24rpx;
+}
+
+.switch-role {
+  margin: 0 auto 60rpx;
+  width: 320rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #DCE5E4;
+  color: #0E8C86;
+  font-size: 28rpx;
+  border-radius: 40rpx;
+}

@@ -1,0 +1,9 @@
+node_modules/
+cloudfunctions/*/node_modules/
+.edge-tmp/
+project.private.config.json
+preview-qr.png
+preview-info.json
+*.log
+.DS_Store
+Thumbs.db

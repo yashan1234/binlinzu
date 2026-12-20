@@ -1,0 +1,97 @@
+.rhero {
+  text-align: center;
+  padding: 96rpx 32rpx 12rpx;
+}
+
+.rlogo {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 32rpx;
+}
+
+.rbrand {
+  margin-top: 20rpx;
+  font-size: 52rpx;
+  font-weight: 700;
+  color: #0E8C86;
+  letter-spacing: 6rpx;
+}
+
+.rslogan {
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #6B7C85;
+}
+
+.rask {
+  text-align: center;
+  font-size: 30rpx;
+  color: #17313B;
+  margin: 56rpx 0 32rpx;
+}
+
+.rcard {
+  margin: 0 32rpx 24rpx;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #E6F5F4;
+  display: flex;
+  align-items: center;
+}
+
+.rcard.land {
+  border-color: #FDEEE6;
+}
+
+.ric {
+  flex: 0 0 88rpx;
+  height: 88rpx;
+  border-radius: 24rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.ric.rent {
+  background: #E6F5F4;
+  color: #0E8C86;
+}
+
+.ric.land {
+  background: #FDEEE6;
+  color: #F0763A;
+}
+
+.rtx {
+  flex: 1;
+  min-width: 0;
+  margin-left: 24rpx;
+}
+
+.rt {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #17313B;
+}
+
+.rd {
+  margin-top: 6rpx;
+  font-size: 26rpx;
+  color: #6B7C85;
+}
+
+.rarr {
+  color: #98A6AD;
+  font-size: 40rpx;
+}
+
+.rfoot {
+  text-align: center;
+  font-size: 22rpx;
+  color: #98A6AD;
+  padding: 24rpx 32rpx 60rpx;
+  line-height: 1.7;
+}

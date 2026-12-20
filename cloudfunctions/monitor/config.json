@@ -1,0 +1,9 @@
+{
+  "triggers": [
+    {
+      "name": "monitorTimer",
+      "type": "timer",
+      "config": "0 */5 * * * * *"
+    }
+  ]
+}

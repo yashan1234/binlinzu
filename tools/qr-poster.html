@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; width: 1080px; height: 1440px; overflow: hidden; }
+  body { background: #FFFFFF; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; display: flex; flex-direction: column; }
+  .head { background: linear-gradient(135deg, #1BB0A3, #0E8C86); padding: 56px 64px; display: flex; align-items: center; }
+  .head img { width: 108px; height: 108px; border-radius: 24px; }
+  .head .name { margin-left: 32px; color: #FFFFFF; font-size: 64px; font-weight: 800; letter-spacing: 4px; }
+  .head .sub { margin-left: auto; color: rgba(255,255,255,.85); font-size: 30px; }
+  .body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 64px; }
+  .use { color: #0E8C86; font-size: 44px; font-weight: 700; margin-bottom: 48px; }
+  .code { width: 620px; height: 620px; display: flex; align-items: center; justify-content: center; }
+  .code img { width: 620px; height: 620px; }
+  .code .ph { width: 620px; height: 620px; border: 4px dashed #B9D9D6; border-radius: 24px; color: #98A6AD; font-size: 32px; display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; padding: 40px; }
+  .title { margin-top: 48px; color: #17313B; font-size: 40px; font-weight: 700; text-align: center; }
+  .community { margin-top: 12px; color: #6B7C85; font-size: 32px; }
+  .foot { padding: 36px 64px 48px; text-align: center; color: #98A6AD; font-size: 28px; border-top: 2px solid #F0F4F4; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <img src="../binlinzu-avatar/avatar-1024.png" alt="">
+    <div class="name">滨邻租</div>
+    <div class="sub">滨江租房信息查询</div>
+  </div>
+  <div class="body">
+    <div class="use">微信扫码 · 滨江租房信息查询</div>
+    <div class="code" id="code"><div class="ph">运营者放入官方小程序码图片<br>（?img=码图路径）</div></div>
+    <div class="title" id="title"></div>
+    <div class="community" id="community"></div>
+  </div>
+  <div class="foot">房源经人工整理 · 租房前请实地核验</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  if (q.get('img')) {
+    document.getElementById('code').innerHTML = '<img src="' + q.get('img') + '" alt="">';
+  }
+  document.getElementById('title').textContent = q.get('title') || '';
+  document.getElementById('community').textContent = q.get('community') || '';
+</script>
+</body>
+</html>

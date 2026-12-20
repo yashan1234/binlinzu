@@ -1,0 +1,10 @@
+.go-btn {
+  margin-top: 40rpx;
+  width: 320rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #0E8C86;
+  color: #FFFFFF;
+  font-size: 32rpx;
+  border-radius: 20rpx;
+}

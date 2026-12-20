@@ -1,0 +1,8 @@
+<view class="wrap">
+  <image class="logo" src="/assets/logo.png" mode="aspectFill" />
+  <view class="title">需同意隐私指引才能使用滨邻租</view>
+  <view class="desc">使用滨邻租时，微信会自动获取你的 openid，并记录访问日志，仅用于安全风控（防爬虫与异常访问处置）；房源信息由平台人工整理并经房东授权展示。租房前请实地核验房源与身份。</view>
+  <view class="link" bindtap="showFull">查看完整隐私保护指引</view>
+  <button class="agree" bindtap="agree">同意并继续</button>
+  <button class="exit" bindtap="exit">退出小程序</button>
+</view>

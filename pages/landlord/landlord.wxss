@@ -1,0 +1,103 @@
+.lbody {
+  padding: 48rpx 32rpx;
+}
+
+.lt {
+  text-align: center;
+  font-size: 44rpx;
+  font-weight: 700;
+  color: #17313B;
+}
+
+.ld {
+  font-size: 28rpx;
+  color: #6B7C85;
+  text-align: center;
+  margin-top: 16rpx;
+  line-height: 1.6;
+}
+
+.lrow {
+  display: flex;
+  align-items: center;
+  margin-top: 32rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #E7E2D8;
+  border-radius: 24rpx;
+  padding: 28rpx;
+}
+
+.lri {
+  flex: 1;
+  min-width: 0;
+}
+
+.lrk {
+  font-size: 24rpx;
+  color: #98A6AD;
+}
+
+.lrv {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #17313B;
+  margin-top: 4rpx;
+  word-break: break-all;
+}
+
+.call {
+  flex: 0 0 auto;
+  margin-left: 24rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  padding: 0 40rpx;
+  background: #E6F5F4;
+  color: #0E8C86;
+  font-size: 30rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+}
+
+.call.disabled {
+  background: #F0F2F2;
+  color: #B4BEC2;
+}
+
+.copy {
+  flex: 0 0 auto;
+  margin-left: 24rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  padding: 0 40rpx;
+  background: #0E8C86;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+}
+
+.phone-empty {
+  color: #B4BEC2;
+  font-weight: 400;
+}
+
+.lback {
+  margin-top: 40rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #E7E2D8;
+  color: #6B7C85;
+  font-size: 30rpx;
+  border-radius: 24rpx;
+}
+
+.lnote {
+  margin-top: 32rpx;
+  font-size: 24rpx;
+  color: #8A6116;
+  background: #FFF6E8;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  line-height: 1.6;
+}

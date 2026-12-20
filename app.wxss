@@ -1,0 +1,108 @@
+page {
+  background: #F5F7F7;
+  color: #22333B;
+  font-size: 30rpx;
+  line-height: 1.6;
+}
+
+.listing-card {
+  display: flex;
+  margin: 24rpx;
+  padding: 24rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(14, 140, 134, 0.08);
+}
+
+.thumb {
+  flex: 0 0 200rpx;
+  height: 200rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #1BB0A3, #0B7F7B);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  font-weight: 600;
+  text-align: center;
+  padding: 12rpx;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.thumb image {
+  width: 100%;
+  height: 100%;
+}
+
+.card-body {
+  flex: 1;
+  margin-left: 24rpx;
+  min-width: 0;
+}
+
+.card-title {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #17313B;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-meta {
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #6B7C85;
+}
+
+.card-rent {
+  margin-top: 12rpx;
+  color: #F0763A;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.card-rent .unit {
+  font-size: 24rpx;
+  font-weight: 400;
+  color: #98A6AD;
+}
+
+.tag-row {
+  margin-top: 12rpx;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tag {
+  margin: 0 12rpx 8rpx 0;
+  padding: 4rpx 16rpx;
+  border-radius: 8rpx;
+  background: #E6F5F4;
+  color: #0E8C86;
+  font-size: 24rpx;
+}
+
+.tag.trust {
+  background: #0E8C86;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.empty {
+  padding: 120rpx 48rpx;
+  text-align: center;
+  color: #98A6AD;
+  font-size: 30rpx;
+}
+
+.notice {
+  margin: 24rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #FFF6E8;
+  color: #8A6116;
+  font-size: 26rpx;
+}

@@ -1,0 +1,193 @@
+.gallery {
+  height: 440rpx;
+}
+
+.gallery image {
+  width: 100%;
+  height: 100%;
+}
+
+.hero {
+  height: 360rpx;
+  background: linear-gradient(135deg, #1BB0A3, #0B7F7B);
+  color: #FFFFFF;
+  font-size: 56rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel {
+  margin: 24rpx;
+  padding: 32rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+}
+
+.title {
+  font-size: 38rpx;
+  font-weight: 700;
+  color: #17313B;
+}
+
+.rent-row {
+  margin-top: 16rpx;
+  display: flex;
+  align-items: baseline;
+}
+
+.rent {
+  color: #F0763A;
+  font-size: 56rpx;
+  font-weight: 800;
+}
+
+.unit {
+  margin-left: 12rpx;
+  color: #98A6AD;
+  font-size: 26rpx;
+}
+
+.grid {
+  margin-top: 24rpx;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cell {
+  width: 50%;
+  padding: 12rpx 0;
+  display: flex;
+}
+
+.k {
+  width: 100rpx;
+  color: #98A6AD;
+  font-size: 28rpx;
+}
+
+.v {
+  color: #22333B;
+  font-size: 28rpx;
+}
+
+.sec-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #17313B;
+  margin-bottom: 16rpx;
+}
+
+.desc {
+  font-size: 30rpx;
+  color: #4A5B64;
+}
+
+.lord-h {
+  display: flex;
+  align-items: center;
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #17313B;
+  margin-bottom: 20rpx;
+}
+
+.lord-h .tag {
+  margin: 0 0 0 16rpx;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-top: 2rpx solid #F0F4F4;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-label {
+  font-size: 26rpx;
+  color: #98A6AD;
+}
+
+.contact-value {
+  margin-top: 4rpx;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #17313B;
+  word-break: break-all;
+}
+
+.call-btn {
+  flex: 0 0 260rpx;
+  margin-left: 24rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  background: #E6F5F4;
+  color: #0E8C86;
+  font-size: 32rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+  padding: 0;
+}
+
+.call-btn.disabled {
+  background: #F0F2F2;
+  color: #B4BEC2;
+}
+
+.copy-btn {
+  flex: 0 0 260rpx;
+  margin-left: 24rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  background: #0E8C86;
+  color: #FFFFFF;
+  font-size: 32rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+  padding: 0;
+}
+
+.phone-empty {
+  color: #B4BEC2;
+  font-weight: 400;
+}
+
+.hint {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #98A6AD;
+}
+
+.fav-btn {
+  margin-top: 28rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #FFFFFF;
+  color: #0E8C86;
+  border: 2rpx solid #0E8C86;
+  font-size: 32rpx;
+  border-radius: 20rpx;
+}
+
+.fav-btn.on {
+  background: #E6F5F4;
+}
+
+.go-btn {
+  margin-top: 40rpx;
+  width: 320rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #0E8C86;
+  color: #FFFFFF;
+  font-size: 32rpx;
+  border-radius: 20rpx;
+}
